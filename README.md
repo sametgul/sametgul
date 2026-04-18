@@ -1,16 +1,23 @@
-## Hi there 👋
+# Samet Gul
 
-<!--
-**sametgul/sametgul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hardware Design Engineer & Researcher at TÜBİTAK UME Atomic Sensor Laboratory.
 
-Here are some ideas to get you started:
+I design FPGA-based instrumentation systems for physics research — high-precision 
+control systems, signal processing pipelines, and ADC/DAC drivers. Currently 
+contributing to atomic sensor projects on the FPGA control and electronics side.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** VHDL · Xilinx Vivado/Vitis · LabVIEW FPGA · MATLAB · Fixed-Point DSP
+
+## Logic Playground
+Public FPGA learning portfolio built on Xilinx hardware (Cmod A7, Zybo Z7, ZedBoard).
+Covers UART, PWM, SPI drivers, PID control, DDS, lock-in amplifier architecture, 
+and precision ADC/DAC interfacing.
+
+→ [Logic Playground](https://github.com/sametgul/logic-playground)
+
+## Background
+- PhD, Computer Engineering — Gebze Technical University
+- MSc & BSc, Electrical & Electronics Engineering — Erciyes University
+- 8+ years in model-based nonlinear control and embedded hardware
+
+📍 Gebze, Turkey · Open to opportunities in quantum technology and scientific instrumentation
