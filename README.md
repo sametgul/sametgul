@@ -1,23 +1,11 @@
 # Samet Gul
 
-Hardware Design Engineer & Researcher at TÜBİTAK UME Atomic Sensor Laboratory.
+I am a Hardware Design Engineer and Researcher with a PhD in Computer Engineering and a background in Electrical and Electronics Engineering.
 
-I design FPGA-based instrumentation systems for physics research — high-precision 
-control systems, signal processing pipelines, and ADC/DAC drivers. Currently 
-contributing to atomic sensor projects on the FPGA control and electronics side.
+My work bridges control systems theory and precision digital hardware. Over eight years I specialized in model-based nonlinear control for electromechanical systems, developing strong intuition for real-time system behavior and feedback design.
 
-**Stack:** VHDL · Xilinx Vivado/Vitis · LabVIEW FPGA · MATLAB · Fixed-Point DSP
+Currently I work as a researcher at TÜBİTAK UME, where I design FPGA-based instrumentation for physics experiments — including high-precision control systems, signal processing pipelines, and ADC/DAC drivers for research-grade measurement systems. I am actively contributing to atomic sensor projects on the FPGA control and electronics side.
 
-## Logic Playground
-Public FPGA learning portfolio built on Xilinx hardware (Cmod A7, Zybo Z7, ZedBoard).
-Covers UART, PWM, SPI drivers, PID control, DDS, lock-in amplifier architecture, 
-and precision ADC/DAC interfacing.
+My technical stack spans VHDL RTL design, Xilinx Vivado/Vitis, LabVIEW FPGA, MATLAB, fixed-point DSP, and hardware/software co-design for Zynq-based SoC platforms.
 
-→ [Logic Playground](https://github.com/sametgul/logic-playground)
-
-## Background
-- PhD, Computer Engineering — Gebze Technical University
-- MSc & BSc, Electrical & Electronics Engineering — Erciyes University
-- 8+ years in model-based nonlinear control and embedded hardware
-
-📍 Gebze, Turkey · Open to opportunities in quantum technology and scientific instrumentation
+I am interested in roles where control theory depth and precision hardware experience come together — particularly in quantum technology and scientific instrumentation.
